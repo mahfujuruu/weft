@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #008236;
+  --color-brand-hover: #006e2e;
+  --color-brand-active: #005a26;
+  --color-brand-light: #e6f3eb;
+  --color-brand-50: #f0fdf4;
+  --color-brand-100: #dcfce7;
+  --color-brand-600: #008236;
+  --color-brand-700: #006e2e;
+}
+
+.btn-primary {
+  background-color: #008236;
+  color: #ffffff;
+  transition: all 0.15s ease-in-out;
+}
+.btn-primary:hover {
+  background-color: #006e2e;
+}
+.btn-primary:active {
+  background-color: #005a26;
+}
